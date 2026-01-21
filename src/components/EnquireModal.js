@@ -185,26 +185,24 @@ const EnquireModal = ({ isOpen, onClose }) => {
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0.8, opacity: 0 }}
             transition={{ type: "spring", damping: 25, stiffness: 300 }}
-            className="bg-white/90 backdrop-blur-lg rounded-2xl shadow-2xl overflow-hidden w-full max-w-4xl max-h-[90vh] flex flex-col md:flex-row font-poppins border border-white/20"
+            className="bg-white/90 backdrop-blur-lg rounded-2xl shadow-2xl overflow-hidden w-full max-w-lg max-h-[90vh] flex flex-col font-poppins border border-white/20"
             onClick={(e) => e.stopPropagation()}
           >
-            {/* Left side - Image/Illustration */}
-            <div className="hidden md:flex md:w-1/2 bg-gradient-to-br from-[#0A2647] to-blue-900 p-8 items-center justify-center">
-              <div className="text-center">
-                <div className="mx-auto flex items-center justify-center">
-                  <img 
-                    src={logo}
-                    alt="Company Logo" 
-                    className="w-64 h-64 object-contain rounded-none"
-                  />
-                </div>
-                <h3 className="text-white text-2xl font-bold mt-6">Find Your Dream Home</h3>
-                <p className="text-blue-100 mt-2">Contact us for exclusive property listings</p>
+            {/* Header with Logo */}
+            <div className="bg-gradient-to-br from-[#0A2647] to-blue-900 p-6 text-center">
+              <div className="mx-auto flex items-center justify-center mb-4">
+                <img 
+                  src={logo}
+                  alt="Company Logo" 
+                  className="w-24 h-24 object-contain rounded-none"
+                />
               </div>
+              <h3 className="text-white text-xl font-bold mb-2">Find Your Dream Home</h3>
+              <p className="text-blue-100 text-sm">Contact us for exclusive property listings</p>
             </div>
 
-            {/* Right side - Form */}
-            <div className="w-full md:w-1/2 p-6 md:p-8 bg-gradient-to-b from-white to-gray-50 relative">
+            {/* Form Section */}
+            <div className="p-6 bg-gradient-to-b from-white to-gray-50 relative">
               {/* Close button */}
               <button
                 onClick={onClose}
@@ -213,7 +211,7 @@ const EnquireModal = ({ isOpen, onClose }) => {
                 <FiX size={24} />
               </button>
 
-              <h2 className="text-3xl font-bold text-[#0A2647] mb-2">Enquire Now</h2>
+              <h2 className="text-2xl font-bold text-[#0A2647] mb-2">Enquire Now</h2>
               <p className="text-gray-600 mb-6">Get in touch with our real estate experts</p>
 
               <form className="space-y-4">
